@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.FruitShooter" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/western_brown</item>
+        <item name="colorPrimaryDark">@color/western_dark_brown</item>
+        <item name="colorAccent">@color/western_gold</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

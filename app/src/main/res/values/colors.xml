@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Western Theme Colors -->
+    <color name="western_brown">#8B4513</color>
+    <color name="western_dark_brown">#654321</color>
+    <color name="western_yellow">#FFD700</color>
+    <color name="western_gold">#FFA500</color>
+    <color name="western_orange">#FF8C00</color>
+    <color name="western_red">#DC143C</color>
+    <color name="western_gray">#696969</color>
+    <color name="western_light_brown">#DEB887</color>
+
+    <!-- System Colors -->
+    <color name="colorPrimary">#8B4513</color>
+    <color name="colorPrimaryDark">#654321</color>
+    <color name="colorAccent">#FFD700</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

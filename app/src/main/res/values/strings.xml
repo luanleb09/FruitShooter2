@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fruit Shooter</string>
+
+    <!-- Main Menu -->
+    <string name="play">PLAY</string>
+    <string name="shop">Shop</string>
+    <string name="daily_reward">Daily Reward</string>
+    <string name="coins">Coins</string>
+    <string name="level">Level %1$d</string>
+    <string name="streak">Streak: %1$d</string>
+
+    <!-- Game -->
+    <string name="hp">HP</string>
+    <string name="bullets">Bullets</string>
+    <string name="mission">Mission</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+
+    <!-- Shop Items -->
+    <string name="item_hp">+1 HP</string>
+    <string name="item_hp_desc">Restore 1 heart point</string>
+    <string name="item_bullets">+10 Bullets</string>
+    <string name="item_bullets_desc">Get 10 extra bullets</string>
+    <string name="item_remove_bomb">Remove Bombs</string>
+    <string name="item_remove_bomb_desc">No bombs in this level</string>
+    <string name="item_remove_fake">Remove Fake Targets</string>
+    <string name="item_remove_fake_desc">No fake targets in this level</string>
+    <string name="item_double_coin">x2 Coins</string>
+    <string name="item_double_coin_desc">Double all coins earned</string>
+
+    <!-- Dialog -->
+    <string name="victory">Victory!</string>
+    <string name="game_over">Game Over</string>
+    <string name="level_complete">Level Complete!</string>
+    <string name="next_level">Next Level</string>
+    <string name="retry">Retry</string>
+    <string name="exit">Exit</string>
+    <string name="use_hp">Use HP (300 coins)</string>
+    <string name="watch_ad">Watch Ad</string>
+    <string name="not_enough_coins">Not enough coins!</string>
+    <string name="purchase_success">Purchase successful!</string>
+</resources>
